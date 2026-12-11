@@ -8,7 +8,7 @@ const items = [
   },
   {
     title: "Factory floor access",
-    desc: "Direct relationships with manufacturing facilities across India, with employer-level consent frameworks.",
+    desc: "Direct relationships with 50+ partner factories and commercial sites across India, with employer-level consent frameworks.",
   },
   {
     title: "Structured QA pipeline",

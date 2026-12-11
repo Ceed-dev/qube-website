@@ -19,7 +19,7 @@ const cards = [
   {
     href: "/capabilities",
     title: "Capabilities & Regions",
-    desc: "13 languages, 1-2 week starts, 10,000+ hours monthly scale. India active, more on the roadmap.",
+    desc: "13 languages, 7-day pilots, 10,000+ hours monthly scale, mono and stereo.",
   },
 ];
 

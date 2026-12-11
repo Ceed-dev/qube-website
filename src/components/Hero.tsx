@@ -73,8 +73,8 @@ export default function Hero() {
           variants={item}
           className="text-lg text-muted max-w-2xl mx-auto leading-relaxed mb-10"
         >
-          Task-specific, consent-clean egocentric data from real manufacturing
-          environments. Built for robotics and embodied AI.
+          Task-specific, consent-clean egocentric data, mono and stereo, from real
+          factories, shops, labs and homes. Built for robotics and embodied AI.
         </motion.p>
 
         <motion.div

@@ -7,7 +7,7 @@ import Regions from "@/components/Regions";
 export const metadata: Metadata = {
   title: "Capabilities",
   description:
-    "13 languages, 1-2 week starts, 10,000+ hours monthly scale. India active, more regions on the roadmap.",
+    "13 languages, 7-day pilots, 10,000+ hours monthly scale, mono and stereo. India active, Southeast Asia onboarding.",
 };
 
 export default function CapabilitiesPage() {

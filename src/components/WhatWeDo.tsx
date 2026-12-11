@@ -7,9 +7,9 @@ export default function WhatWeDo() {
         <p className="text-xl md:text-2xl leading-relaxed text-ink font-medium">
           We run end-to-end data collection projects — from contributor
           briefing and recording to QA review and annotation delivery. Our
-          focus is task-specific, environment-specific data from Indian
-          manufacturing settings: auto components, electronics assembly, and
-          pharma packaging.
+          focus is task-specific, environment-specific data, in mono or calibrated
+          stereo: Indian factory lines, commercial sites like retail, hospitality
+          and repair workshops, labs, and real homes.
         </p>
       </Reveal>
     </section>

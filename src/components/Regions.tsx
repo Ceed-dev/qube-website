@@ -6,19 +6,19 @@ const regions = [
     name: "India",
     status: "Active",
     statusColor: "bg-orange text-white",
-    desc: "Manufacturing environments: auto components, electronics assembly, pharma packaging.",
+    desc: "Factories, commercial sites, labs and homes. Mono and stereo.",
   },
   {
-    name: "South America + Philippines",
-    status: "Exploring",
+    name: "Southeast Asia",
+    status: "Partners onboarding",
     statusColor: "bg-orange-light text-orange",
-    desc: "Early-stage exploration for future expansion.",
+    desc: "Collection partners in the Philippines and Indonesia.",
   },
   {
-    name: "SEA + Japan",
-    status: "Planned",
+    name: "Latin America",
+    status: "Building network",
     statusColor: "bg-divider text-muted",
-    desc: "On the roadmap for future regional expansion.",
+    desc: "Partner network forming for future projects.",
   },
 ];
 

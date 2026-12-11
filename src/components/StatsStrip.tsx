@@ -30,7 +30,7 @@ function Counter({ to, suffix = "" }: { to: number; suffix?: string }) {
 const stats = [
   { node: <Counter to={13} />, label: "Languages across India" },
   { node: "1–2 wks", label: "To project start" },
-  { node: <Counter to={500} suffix="+" />, label: "Hours, pilot minimum" },
+  { node: "7 days", label: "Pilot delivery" },
   { node: <Counter to={10000} suffix="+" />, label: "Hours/month at scale" },
 ];
 

@@ -13,8 +13,16 @@ const rows = [
     value: "Ready to begin within 1-2 weeks of project brief and sample approval.",
   },
   {
+    label: "Pilot",
+    value: "Start with a 5-hour pilot of your task, in your format, delivered in 7 days.",
+  },
+  {
     label: "Volume",
-    value: "Pilot runs from 500 hours. Scale up to 10,000+ approved hours per month.",
+    value: "Scale up to 10,000+ approved hours per month across household, commercial and industrial sites.",
+  },
+  {
+    label: "Rigs",
+    value: "Mono RGB (iPhone, GoPro) and calibrated stereo head rigs. Delivered raw or as MCAP.",
   },
 ];
 

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s — Qube",
   },
   description:
-    "Task-specific, consent-clean egocentric data from real manufacturing environments in India. Built for robotics and embodied AI.",
+    "Task-specific, consent-clean egocentric data, mono and stereo, from real factories, shops, labs and homes in India. Built for robotics and embodied AI.",
 };
 
 export default function RootLayout({
