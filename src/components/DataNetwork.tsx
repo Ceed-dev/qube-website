@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 import SectionLabel from "./SectionLabel";
 
 const stats = [
-  { num: "100", label: "Factory Connections" },
-  { num: "150,000 hrs", label: "Industrial Data Network" },
-  { num: "9", label: "Manufacturing Sectors" },
+  { num: "50+", label: "Partner Factories" },
+  { num: "10,000+ hrs", label: "Monthly Capacity" },
+  { num: "80%+", label: "Passing QA" },
 ];
 
 const sectors = [
@@ -35,7 +35,7 @@ const rows = [
   {
     label: "Household / Consumer AI",
     value:
-      "150 dedicated household contributors with 50+ GoPro rigs and studio setups for home robotics and daily-activity training data.",
+      "150+ in-house household contributors and 50+ calibrated stereo head rigs for home robotics and daily-activity training data.",
   },
   {
     label: "Validation Pipeline",
@@ -50,8 +50,8 @@ export default function DataNetwork() {
       <div className="max-w-4xl mx-auto">
         <SectionLabel>Data Network &amp; Factory Access</SectionLabel>
         <p className="text-muted leading-relaxed mb-10 max-w-2xl">
-          Qube operates a physical network of 100 manufacturing facilities across India, spanning
-          9 industrial sectors. Factory-floor relationships give clients direct access to authentic
+          Qube works with a network of 50+ partner factories across India, spanning
+          9 industrial sectors, plus commercial sites, labs and homes. Factory-floor relationships give clients direct access to authentic
           task demonstration data — collected, QA-validated, and annotated through our own pipeline
           before delivery.
         </p>
@@ -100,14 +100,7 @@ export default function DataNetwork() {
           </span>
         </div>
 
-        {/* Brand supply line */}
-        <div className="mb-10">
-          <span className="font-semibold text-ink text-sm">Connected factories supply brands including: </span>
-          <span className="font-semibold text-orange text-sm">boAt</span>
-          <span className="text-muted text-sm"> (electronics)  ·  </span>
-          <span className="font-semibold text-orange text-sm">TVS · Bajaj · BMW</span>
-          <span className="text-muted text-sm"> (automotive)</span>
-        </div>
+        <div className="mb-10" />
 
         {/* Capability rows */}
         <div className="border border-divider rounded-xl overflow-hidden">

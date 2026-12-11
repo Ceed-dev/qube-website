@@ -9,7 +9,7 @@ export default function WhatAreWe() {
         <p className="text-xl md:text-2xl leading-relaxed text-ink font-medium">
           Qube is a data collection company built for physical AI. We source,
           record, and deliver egocentric (first-person POV) training data from
-          real-world environments in India — the kind of data that teaches
+          real factories, shops, labs and homes in India — the kind of data that teaches
           robots and autonomous systems how humans actually move and work.
         </p>
       </Reveal>
